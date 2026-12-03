@@ -54,9 +54,6 @@
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "qs": "^6.16.0",
-    "@ts-morph/common": {
-      "minimatch": "^11.0.1"
-    }
+    "qs": "^6.16.0"
   }
 }
